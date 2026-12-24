@@ -9,6 +9,7 @@
   bmfmeldung:["BMF – Mitteilungspflicht nach § 146a Absatz 4 AO","https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Weitere_Steuerthemen/Abgabenordnung/2024-06-28-mitteilungsverpflichtung-nach-AO.html"],
   aeao2026:["BMF – Neufassung AEAO zu § 146a vom 26.10.2026","https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Weitere_Steuerthemen/Abgabenordnung/2026-10-26-neufassung-aeao-zu-paragraf-146a.pdf?__blob=publicationFile&v=4"],
   pbefg:["PBefG – amtliche Fassung","https://www.gesetze-im-internet.de/pbefg/"],
+  pflvg:["Pflichtversicherungsgesetz – amtliche Fassung","https://www.gesetze-im-internet.de/pflvg/"],
   fev:["FeV § 48 – Fahrerlaubnis zur Fahrgastbeförderung","https://www.gesetze-im-internet.de/fev_2010/__48.html"],
   bokraft:["BOKraft – amtliche Fassung","https://www.gesetze-im-internet.de/bokraft_1975/"],
   stvo:["StVO § 21 – Personenbeförderung und Kindersicherung","https://www.gesetze-im-internet.de/stvo_2013/__21.html"],
@@ -94,7 +95,7 @@
  const socialChapter=window.LESSONS?.find(x=>x.id==="sozialversicherung");
  if(socialChapter){socialChapter.title="Mindestlohn, Minijob und Arbeitgebernachweise";socialChapter.lead="Vertiefung zu Mindestlohn, Beschäftigungsmeldungen und Nachweispflichten.";}
 
- window.CONTENT_STATUS={checkedAt:"24.12.2026",basis:"PBZugV Anlage 3, PBefG, FeV, BOKraft, StVO, AO, KassenSichV, KassARuaÄndG BGBl. 2026 I Nr. 412 und BMF-Schreiben bis 26.10.2026",note:"Ergänzungsrunde 1. Regionale Tarife, behördliche Einzelfallentscheidungen und spätere Änderungen sind gesondert zu prüfen."};
+ window.CONTENT_STATUS={checkedAt:"24.12.2026",basis:"PBZugV Anlage 3, PBefG, FeV, BOKraft, StVO, AO, KassenSichV, KassARuaÄndG BGBl. 2026 I Nr. 412 und BMF-Schreiben bis 26.10.2026",note:"Fachliche Erweiterungs- und Korrekturrunde. Regionale Tarife, behördliche Einzelfallentscheidungen und spätere Änderungen sind gesondert zu prüfen."};
 
  window.LESSONS.push(
  lesson("tarifrecht-praxis","Beförderung & Tarife","Tarifpflicht und örtliche Taxitarife","Wie werden Beförderungsentgelte festgelegt?",10,["Recht","Kunden"],`<h3>Pflichtfahrgebiet</h3><p>Innerhalb des Pflichtfahrgebiets gelten die von der zuständigen Behörde festgesetzten Beförderungsentgelte und -bedingungen. Die konkrete Tarifordnung ist örtlich geregelt; es gibt keinen bundesweit einheitlichen Taxitarif.</p><h3>Fahrten außerhalb des Pflichtfahrgebiets</h3><p>Außerhalb des Pflichtfahrgebiets können andere Regeln gelten. Ob Festpreise vereinbart werden dürfen und wann dies geschehen muss, richtet sich nach PBefG und örtlicher Tarifordnung. Vor dem Einsatz in einer anderen Gemeinde sind die dortigen Vorgaben zu prüfen.</p><div class="callout warn"><b>Prüfungsfalle:</b> Im Pflichtfahrgebiet darf der Fahrer nicht eigenmächtig einen anderen Preis festlegen.</div>`,"Im Pflichtfahrgebiet gilt die örtliche Taxi-Tarifordnung. Tarife und Pflichtfahrgebiete sind nicht bundesweit einheitlich.",["pbefg"]),
