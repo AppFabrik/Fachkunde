@@ -3,10 +3,11 @@
 Lern-PWA für die IHK-Fachkundeprüfung Taxi- und Mietwagenverkehr.
 
 ## Inhalte
-- Lernbuch mit 18 Kapiteln, Erklärungen, Praxisbeispielen, Merksätzen und selbst erstellten SVG-/CSS-Schaubildern
-- Fragenpool mit 84 selbst formulierten Multiple-Choice-Übungsfragen und Antworterklärungen
+- Lernbuch mit 19 Kapiteln, Erklärungen, Praxisbeispielen, Merksätzen und selbst erstellten SVG-/CSS-Schaubildern
+- Fragenpool mit 78 selbst formulierten Multiple-Choice-Übungsfragen und Antworterklärungen
 - Themenübungen, gespeicherte Fehler, Lernstand und gemischte Prüfungsrunden
 - Prüfungsrunden mit bis zu 20 Fragen: Auswahl und Reihenfolge werden zufällig gemischt; bereits verwendete Fragen werden über mehrere Runden möglichst lange ausgeschlossen
+- Ergänzungen zu Berufszugang, Sozialversicherung, Zahlungsverkehr, BOKraft-Ausstattung, steuerlichen Einzelaufzeichnungen und Kindersicherung
 - Smartphone-App-Icon, PWA-Manifest und Offline-Service-Worker
 
 ## Veröffentlichung
@@ -18,5 +19,5 @@ Lernantworten und Ergebnisse werden lokal im Browser (localStorage) gespeichert.
 ## Fachlicher Hinweis
 Dies ist ein Lernsystem mit eigens formulierten Übungsfragen, keine amtliche IHK-Prüfungssoftware. Die Fragen sind keine Original-IHK-Prüfungsfragen. Rechtsinhalte sind didaktische Zusammenfassungen und müssen anhand der verlinkten aktuellen amtlichen Quellen geprüft werden. Örtliche Tarifordnungen und behördliche Vorgaben können abweichen. Die Lerninhalte ersetzen keine Rechts- oder Steuerberatung.
 
-## Quellenbasis
-PBefG, PBZugV Anlage 3, BOKraft, FeV, ArbZG, UStG sowie IHK-Informationen zur Fachkundeprüfung. Gesetzeslinks sind in den jeweiligen Kapiteln hinterlegt.
+## Quellenbasis und Prüfstand
+Fachliche Ergänzungsrunde 1: Rechtsstand 24.12.2026. Grundlage sind insbesondere PBefG, PBZugV Anlage 3, BOKraft, FeV, StVO, ArbZG, MiLoV5, AO, KassenSichV sowie das BMF-Schreiben vom 11.03.2024 zu Taxi- und Mietwagenaufzeichnungen. Gesetzeslinks sind in den jeweiligen Kapiteln hinterlegt. Regionale Tarifordnungen, behördliche Einzelfallentscheidungen und Änderungen nach dem Prüfdatum müssen gesondert geprüft werden.
