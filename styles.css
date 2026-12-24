@@ -149,3 +149,6 @@ img,svg,video,canvas{max-width:100%}
 .hero .hero-actions .button{width:100%;min-height:54px}
 #searchResults{scroll-margin-top:16px}
 @media(max-width:480px){.hero-search-row{gap:7px}.hero-search input{padding:13px 11px;font-size:15px}.hero-search .button{min-width:88px;padding:12px 13px}.hero-search{margin-top:20px}}
+
+/* Focus mode: hide the landing hero once a learning area is opened, so the selected content is immediately visible. */
+body.focused-view .hero,body.focused-view .stats-grid{display:none!important}body.focused-view .shell{padding-top:12px}body.focused-view .tabs{margin-top:0}
