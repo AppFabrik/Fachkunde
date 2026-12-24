@@ -1,21 +1,21 @@
 # Fachkunde Mobil – Taxi & Mietwagen
 
-PWA-Lerntrainer mit lokalem Lernstand (localStorage), Übungsfragen, Fehlerwiederholung und einer einfachen Prüfungssimulation.
+Lern-PWA für die IHK-Fachkundeprüfung Taxi- und Mietwagenverkehr.
+
+## Inhalte
+- Lernbuch mit 12 Kapiteln, Erklärungen, Praxisbeispielen, Merksätzen und selbst erstellten SVG-/CSS-Schaubildern
+- Fragenpool mit 40+ selbst formulierten Multiple-Choice-Übungsfragen
+- Erklärungen nach jeder Antwort, gespeicherte Fehler, Lernstand und gemischte Übungsrunden
+- PWA-Manifest und Offline-Service-Worker
 
 ## Veröffentlichung
-GitHub Pages auf dem Branch `main` und im Root-Verzeichnis veröffentlichen. Die Startdatei muss exakt `index.html` (klein geschrieben) heißen.
+GitHub Pages auf Branch `main`, Verzeichnis Root. Startdatei: `index.html` (klein geschrieben). `Index.html` ist ein Kompatibilitäts-Redirect.
 
 ## Datenschutz
-Lernantworten und Ergebnisse bleiben im Browser auf diesem Gerät. Es gibt keinen Login und keinen Server zum Speichern des Lernstands.
+Lernantworten und Ergebnisse werden lokal im Browser (localStorage) gespeichert. Kein Login und kein serverseitiges Lernprofil.
 
-## Wichtiger fachlicher Hinweis
-Dies ist ein Lernprototyp mit eigens formulierten Übungsfragen. Er ersetzt weder die IHK-Prüfung noch aktuelle Gesetzestexte, behördliche Auskünfte oder einen vollständigen Fachkundelehrgang. Rechts- und Steuervorschriften müssen vor einer produktiven Lernfreigabe anhand aktueller amtlicher Quellen geprüft und ergänzt werden. Es werden keine Original-IHK-Prüfungsfragen behauptet.
+## Fachlicher Hinweis
+Dies ist ein Lernsystem mit eigens formulierten Übungsfragen, keine amtliche IHK-Prüfungssoftware. Die Fragen sind keine Original-IHK-Prüfungsfragen. Rechtsinhalte sind didaktische Zusammenfassungen und müssen anhand der verlinkten aktuellen amtlichen Quellen geprüft werden. Örtliche Tarifordnungen und behördliche Vorgaben können abweichen. Die Lerninhalte ersetzen keine Rechts- oder Steuerberatung.
 
-## Dateien
-- index.html – App-Einstieg
-- styles.css – Gestaltung
-- questions.js – Fragenbestand
-- app.js – Lernlogik
-- manifest.webmanifest – PWA-Metadaten
-- sw.js – Offline-Cache
-- icon.svg – App-Symbol
+## Quellenbasis
+PBefG, PBZugV Anlage 3, BOKraft, FeV, ArbZG, UStG sowie IHK-Informationen zur Fachkundeprüfung. Gesetzeslinks sind in den jeweiligen Kapiteln hinterlegt.
