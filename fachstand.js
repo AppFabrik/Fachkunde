@@ -68,6 +68,13 @@
  "Fallstudien verlangen Regel erkennen, Sachverhalt prüfen und eine begründete betriebliche Entscheidung treffen. Antworte strukturiert: Rechtsregel – Anwendung – Ergebnis – Maßnahme.",["pbefg","pbzugv","bokraft","arbzg","stvo","ao"]));
 
 
+
+ const examChapter=window.LESSONS?.find(x=>x.id==="start");
+ if(examChapter&&!examChapter.body.includes("schriftliche Fragen mit direkter Antwort")){
+  examChapter.body+=`<h3>Was in den schriftlichen Teilen tatsächlich vorkommt</h3><p>§ 4 PBZugV schreibt zwei schriftliche Prüfungsteile vor. Sie bestehen aus Multiple-Choice-Fragen, schriftlichen Fragen mit direkter Antwort sowie schriftlichen Übungen und Fallstudien. Für Taxi- und Mietwagenverkehr beträgt die Mindestdauer jeder schriftlichen Teilprüfung jeweils eine Stunde.</p><p>Die mündliche Prüfung entfällt, wenn die schriftliche Prüfung nicht bestanden ist. Sie entfällt ebenfalls, wenn bereits in den schriftlichen Prüfungsteilen mindestens 60 Prozent der möglichen Gesamtpunktezahl erreicht wurden. Zum Bestehen müssen insgesamt mindestens 60 Prozent und in jedem Prüfungsteil mindestens 50 Prozent erreicht werden.</p><div class="callout tip"><b>Konsequenz fürs Lernen:</b> Nur Multiple Choice zu üben reicht nicht. Du musst Rechenwege aufschreiben, offene Fragen verständlich beantworten und betriebliche Fallstudien begründen können.</div>`;
+  examChapter.sources.push(S.pbzugv);
+ }
+
  const accessChapter=window.LESSONS?.find(x=>x.id==="berufszugang");
  if(accessChapter&&!accessChapter.body.includes("2.250 Euro für das erste Fahrzeug")){
   accessChapter.body+=`<h3>Konkreter Mindestnachweis der finanziellen Leistungsfähigkeit</h3><p>Für Taxi- und Mietwagenunternehmen müssen Eigenkapital und anrechenbare Reserven mindestens <b>2.250 Euro für das erste eingesetzte Fahrzeug</b> und <b>1.250 Euro für jedes weitere Fahrzeug</b> betragen. Grundlage ist § 2 PBZugV in Verbindung mit Artikel 7 der Verordnung (EG) Nr. 1071/2009. Zusätzlich muss die Zahlungsfähigkeit gesichert sein; erhebliche Rückstände aus Steuern oder Sozialversicherungsbeiträgen können gegen die finanzielle Leistungsfähigkeit sprechen. Der Nachweis erfolgt mit den vorgeschriebenen Bescheinigungen und – wenn kein Jahresabschluss vorliegt – einer bestätigten Vermögensübersicht.</p><div class="callout warn"><b>Prüfungsfalle:</b> Die Beträge sind kein frei verfügbares Startkapital, das man nur einmal vorzeigen muss. Eigenkapital und Reserven müssen nachgewiesen und für die Betriebsführung tatsächlich vorhanden sein.</div>`;
