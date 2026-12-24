@@ -3,10 +3,11 @@
 Lern-PWA für die IHK-Fachkundeprüfung Taxi- und Mietwagenverkehr.
 
 ## Inhalte
-- Lernbuch mit 12 Kapiteln, Erklärungen, Praxisbeispielen, Merksätzen und selbst erstellten SVG-/CSS-Schaubildern
-- Fragenpool mit 40+ selbst formulierten Multiple-Choice-Übungsfragen
-- Erklärungen nach jeder Antwort, gespeicherte Fehler, Lernstand und gemischte Übungsrunden
-- PWA-Manifest und Offline-Service-Worker
+- Lernbuch mit 18 Kapiteln, Erklärungen, Praxisbeispielen, Merksätzen und selbst erstellten SVG-/CSS-Schaubildern
+- Fragenpool mit 84 selbst formulierten Multiple-Choice-Übungsfragen und Antworterklärungen
+- Themenübungen, gespeicherte Fehler, Lernstand und gemischte Prüfungsrunden
+- Prüfungsrunden mit bis zu 20 Fragen: Auswahl und Reihenfolge werden zufällig gemischt; bereits verwendete Fragen werden über mehrere Runden möglichst lange ausgeschlossen
+- Smartphone-App-Icon, PWA-Manifest und Offline-Service-Worker
 
 ## Veröffentlichung
 GitHub Pages auf Branch `main`, Verzeichnis Root. Startdatei: `index.html` (klein geschrieben). `Index.html` ist ein Kompatibilitäts-Redirect.
