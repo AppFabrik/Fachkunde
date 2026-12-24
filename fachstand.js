@@ -69,6 +69,12 @@
 
 
 
+
+ const calcChapter=window.LESSONS?.find(x=>x.id==="kalkulation");
+ if(calcChapter&&calcChapter.body.includes('<div class="cost-stack"><div><span>Umsatz / Erlöse</span><b>+</b></div>')){
+  calcChapter.body=calcChapter.body.replace('<div class="cost-stack"><div><span>Umsatz / Erlöse</span><b>+</b></div><div><span>Fixkosten</span><b>−</b></div><div><span>Variable Kosten</span><b>−</b></div><div class="result"><span>Betriebsergebnis</span><b>=</b></div></div>','<div class="fare-equation"><span>Umsatz / Erlöse</span><b>−</b><span>Fixkosten</span><b>−</b><span>variable Kosten</span><b>=</b><strong>Betriebsergebnis</strong></div>');
+ }
+
  const examChapter=window.LESSONS?.find(x=>x.id==="start");
  if(examChapter&&!examChapter.body.includes("schriftliche Fragen mit direkter Antwort")){
   examChapter.body+=`<h3>Was in den schriftlichen Teilen tatsächlich vorkommt</h3><p>§ 4 PBZugV schreibt zwei schriftliche Prüfungsteile vor. Sie bestehen aus Multiple-Choice-Fragen, schriftlichen Fragen mit direkter Antwort sowie schriftlichen Übungen und Fallstudien. Für Taxi- und Mietwagenverkehr beträgt die Mindestdauer jeder schriftlichen Teilprüfung jeweils eine Stunde.</p><p>Die mündliche Prüfung entfällt, wenn die schriftliche Prüfung nicht bestanden ist. Sie entfällt ebenfalls, wenn bereits in den schriftlichen Prüfungsteilen mindestens 60 Prozent der möglichen Gesamtpunktezahl erreicht wurden. Zum Bestehen müssen insgesamt mindestens 60 Prozent und in jedem Prüfungsteil mindestens 50 Prozent erreicht werden.</p><div class="callout tip"><b>Konsequenz fürs Lernen:</b> Nur Multiple Choice zu üben reicht nicht. Du musst Rechenwege aufschreiben, offene Fragen verständlich beantworten und betriebliche Fallstudien begründen können.</div>`;
