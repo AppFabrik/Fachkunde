@@ -5,7 +5,7 @@
   pbzugv2:["PBZugV § 2 – Finanzielle Leistungsfähigkeit","https://www.gesetze-im-internet.de/pbzugv/__2.html"],
   ao146a:["AO § 146a – elektronische Aufzeichnungssysteme","https://www.gesetze-im-internet.de/ao_1977/__146a.html"],
   kass10:["KassenSichV § 10 – Anwendungsregeln für Wegstreckenzähler","https://www.gesetze-im-internet.de/kassensichv/__10.html"],
-  bgbl412:["KassARuaÄndG – BGBl. 2026 I Nr. 412","https://recht.bund.de/eli/bund/bgbl-1/2026/412"],
+  bgbl412:["KassARuaÄndG – BGBl. 2026 I Nr. 412","https://www.recht.bund.de/eli/bund/bgbl-1/2026/412"],
   bmfmeldung:["BMF – Mitteilungspflicht nach § 146a Absatz 4 AO","https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Weitere_Steuerthemen/Abgabenordnung/2024-06-28-mitteilungsverpflichtung-nach-AO.html"],
   aeao2026:["BMF – Neufassung AEAO zu § 146a vom 26.10.2026","https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Weitere_Steuerthemen/Abgabenordnung/2026-10-26-neufassung-aeao-zu-paragraf-146a.pdf?__blob=publicationFile&v=4"],
   pbefg:["PBefG – amtliche Fassung","https://www.gesetze-im-internet.de/pbefg/"],
