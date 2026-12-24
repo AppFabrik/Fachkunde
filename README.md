@@ -5,7 +5,9 @@ Lern-PWA für die IHK-Fachkundeprüfung Taxi- und Mietwagenverkehr.
 ## Inhalte
 - Lernbuch mit 30 Kapiteln, Erklärungen, Praxisbeispielen, Merksätzen und selbst erstellten SVG-/CSS-Schaubildern
 - Fragenpool mit 175 selbst formulierten Multiple-Choice-Übungsfragen und Antworterklärungen
-- Offline-Nachschlage-Suche mit eigenständigem Fachlexikon, Synonymen, Tippfehler-Toleranz sowie Treffern aus Kapiteln und Übungsfragen
+- Nachschlage-Suche mit eigenständigem Fachlexikon, Synonymen und Tippfehler-Toleranz; bei null lokalen Treffern automatische Online-Abfrage bei Wikipedia (MediaWiki-Suche) und DuckDuckGo Instant Answers
+- Online-Ergebnisse werden in der App mit Quellenlinks angezeigt; zusätzliche Links zu einer allgemeinen Websuche
+- Online-Recherche benötigt Internet. Suchbegriffe werden an Wikipedia und DuckDuckGo übermittelt; keine vertraulichen oder personenbezogenen Angaben eingeben. Die freien Schnittstellen liefern keine vollständige Google-/Web-Suchergebnisliste.
 - Praxislexikon mit aktuell 40+ Begriffseinträgen, verständlicher Erklärung, Alltagshinweisen, Warnhinweisen und amtlichen Quellen
 - Themenübungen, gespeicherte Fehler, Lernstand und gemischte Prüfungsrunden
 - Prüfungsrunden mit bis zu 20 Fragen: Auswahl und Reihenfolge werden zufällig gemischt; bereits verwendete Fragen werden über mehrere Runden möglichst lange ausgeschlossen
