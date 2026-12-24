@@ -23,4 +23,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add icon-192.png icon-512.png
-          git diff --cached --quiet || (git commit -m "Add PNG app icons" && git push)
+          if ! git diff --cached --quiet; then
+            git commit -m "Add PNG app icons"
+            git pull --rebase origin main
+            git push
+          fi
