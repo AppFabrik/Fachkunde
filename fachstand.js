@@ -81,7 +81,7 @@
  const socialChapter=window.LESSONS?.find(x=>x.id==="sozialversicherung");
  if(socialChapter){socialChapter.title="Mindestlohn, Minijob und Arbeitgebernachweise";socialChapter.lead="Vertiefung zu Mindestlohn, Beschäftigungsmeldungen und Nachweispflichten.";}
 
- window.CONTENT_STATUS={checkedAt:"24.12.2026",basis:"PBZugV Anlage 3, amtliche Gesetzesfassungen und BMF-Schreiben vom 11.03.2024",note:"Ergänzungsrunde 1. Regionale Tarife, behördliche Einzelfallentscheidungen und spätere Änderungen sind gesondert zu prüfen."};
+ window.CONTENT_STATUS={checkedAt:"24.12.2026",basis:"PBZugV Anlage 3, PBefG, FeV, BOKraft, StVO, AO, KassenSichV, KassARuaÄndG BGBl. 2026 I Nr. 412 und BMF-Schreiben bis 26.10.2026",note:"Ergänzungsrunde 1. Regionale Tarife, behördliche Einzelfallentscheidungen und spätere Änderungen sind gesondert zu prüfen."};
  const Q=[
  ["n01","Recht","Welche drei Voraussetzungen sind zentrale Berufszugangsvoraussetzungen?",["Zuverlässigkeit, finanzielle Leistungsfähigkeit und fachliche Eignung","Wohnsitz, Fahrzeugfarbe und Fahrpraxis","Gewerbeanmeldung, Werbung und Taxistand","Führerschein, Funkgerät und Büro"],0,"Diese drei Voraussetzungen sind die zentralen Genehmigungsvoraussetzungen."],
  ["n02","Recht","Ersetzt eine Gewerbeanmeldung die PBefG-Genehmigung?",["Ja, immer","Nur bei Mietwagen","Nein, das sind unterschiedliche Anforderungen","Nur beim Einzelunternehmen"],2,"Die Gewerbeanmeldung ersetzt keine personenbeförderungsrechtliche Genehmigung."],
