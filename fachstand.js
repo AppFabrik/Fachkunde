@@ -139,5 +139,5 @@
  const bank=window.QUESTION_BANK||[],known=new Set(bank.map(x=>x.id));
  for(const r of Q) if(!known.has(r[0])) bank.push({id:r[0],topic:r[1],q:r[2],a:r[3],correct:r[4],why:r[5]});
  window.QUESTION_BANK=bank;
- window.CONTENT_STATUS={checkedAt:"24.12.2026",basis:"PBZugV Anlage 3, amtliche Gesetzesfassungen und BMF-Schreiben vom 11.03.2024",note:"Ergänzungsrunde 1. Regionale Tarife, behördliche Einzelfallentscheidungen und spätere Änderungen sind gesondert zu prüfen."};
+ window.CONTENT_STATUS={checkedAt:"24.12.2026",basis:"PBZugV Anlage 3, PBefG, FeV, BOKraft, StVO, AO, KassenSichV, KassARuaÄndG BGBl. 2026 I Nr. 412 und BMF-Schreiben bis 26.10.2026",note:"Ergänzungsrunde 1. Regionale Tarife, behördliche Einzelfallentscheidungen und spätere Änderungen sind gesondert zu prüfen."};
 })();
